@@ -9,6 +9,9 @@ The Bioinformatics Core and HPC team at the University Health Network utilizes P
 * [Style Guide for Python code](http://www.python.org/dev/peps/pep-0008/)
 
 
+## Custom Python Packages
+When developing tools, create packages to provide reusable code.  The creation of packages will allow for easy installation, distribution (through [PyPi](https://packaging.python.org/tutorials/packaging-projects/)) and default code base structure.
+
 ## Tools
 - [Visual Code Studio](https://code.visualstudio.com) - Modern IDE for various programming languages from Microsoft, free
 - [Sublime Text](https://www.sublimetext.com) - Modern IDE for various programming languages, free with paid features available on multiple operating systems
