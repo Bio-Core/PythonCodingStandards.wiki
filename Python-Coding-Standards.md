@@ -10,7 +10,8 @@ The Bioinformatics Core and HPC team at the University Health Network utilizes P
 
 
 ## Custom Python Packages
-When developing tools, create packages to provide reusable code.  The creation of packages will allow for easy installation, distribution (through [PyPi](https://packaging.python.org/tutorials/packaging-projects/)) and default code base structure.
+When developing tools, create packages to provide reusable code.  The creation of packages will allow for easy installation, distribution (through [PyPi](https://pypi.org)) and default code base structure.  For those new to creating packages, go through the official [Packaging Python Projects](https://packaging.python.org/tutorials/packaging-projects/).
+
 
 ## Tools
 - [Visual Code Studio](https://code.visualstudio.com) - Modern IDE for various programming languages from Microsoft, free
