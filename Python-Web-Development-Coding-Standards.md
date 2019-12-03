@@ -6,3 +6,6 @@ Web based tools have become a key body of work for the BioCore team.  To ensure 
 
 ## Forms
 Creating interactive forms is easily done using the `Flask-WTF` package.
+
+### Installation
+```pip install flask_wtf```
